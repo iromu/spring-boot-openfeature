@@ -8,7 +8,7 @@ the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no Statsig SDK key:
 
 ```bash
-java -jar target/statsig-simple-4.1.2-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/statsig-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeStatsigProviderConfig` registers a `@Primary` `FeatureProvider`, so the Statsig
@@ -21,7 +21,7 @@ Drop the switch and supply your SDK key:
 
 ```bash
 export STATSIG_SDK_KEY=<your-sdk-key>
-java -jar target/statsig-simple-4.1.2-SNAPSHOT.jar
+java -jar target/statsig-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.statsig.*` from `application.yaml`: `sdk-key`

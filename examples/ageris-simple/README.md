@@ -8,7 +8,7 @@ through the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no Ageris configuration files:
 
 ```bash
-java -jar target/ageris-simple-4.1.4-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/ageris-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeAgerisProviderConfig` registers a `@Primary` `FeatureProvider`, so the Ageris
@@ -23,7 +23,7 @@ files from `<path>/<application>/`:
 ```bash
 export AGERIS_CONFIG_PATH=/etc/my-app
 # featureflags.json must live at /etc/my-app/AgerisApplication/featureflags.json
-java -jar target/ageris-simple-4.1.4-SNAPSHOT.jar
+java -jar target/ageris-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.ageris.*` from `application.yaml`:

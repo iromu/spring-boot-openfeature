@@ -8,7 +8,7 @@ OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no Google credentials:
 
 ```bash
-java -jar target/gcp-simple-4.1.2-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/gcp-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeGcpProviderConfig` registers a `@Primary` `FeatureProvider`, so the GCP
@@ -22,7 +22,7 @@ Drop the switch and supply a project:
 ```bash
 export GCP_PROJECT_ID=<your-project>
 export GOOGLE_APPLICATION_CREDENTIALS=/path/to/service-account.json   # optional; unset falls back to ADC
-java -jar target/gcp-simple-4.1.2-SNAPSHOT.jar
+java -jar target/gcp-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.gcp.*` from `application.yaml`: `type`

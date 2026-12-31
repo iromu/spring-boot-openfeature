@@ -8,7 +8,7 @@ OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no FeatBit token:
 
 ```bash
-java -jar target/featbit-simple-4.1.3-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/featbit-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeFeatBitProviderConfig` registers a `@Primary` `FeatureProvider`, so the FeatBit
@@ -23,7 +23,7 @@ Drop the switch and supply an app token plus your environment's endpoints:
 export FEATBIT_TOKEN=your-featbit-app-token
 export FEATBIT_STREAMING_URL=wss://your-environment.streaming.featbit.co
 export FEATBIT_EVENT_URL=https://your-environment.api.featbit.co
-java -jar target/featbit-simple-4.1.3-SNAPSHOT.jar
+java -jar target/featbit-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.featbit.*` from `application.yaml`: `token`,

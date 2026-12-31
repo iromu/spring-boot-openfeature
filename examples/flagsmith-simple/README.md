@@ -8,7 +8,7 @@ the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no Flagsmith API key:
 
 ```bash
-java -jar target/flagsmith-simple-4.1.2-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/flagsmith-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeFlagsmithProviderConfig` registers a `@Primary` `FeatureProvider`, so the Flagsmith
@@ -21,7 +21,7 @@ Drop the switch and supply your API key:
 
 ```bash
 export FLAGSMITH_API_KEY=<your-server-side-sdk-token>
-java -jar target/flagsmith-simple-4.1.2-SNAPSHOT.jar
+java -jar target/flagsmith-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.flagsmith.api-key` from `application.yaml`. The

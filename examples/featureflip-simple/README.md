@@ -8,7 +8,7 @@ the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no Featureflip credentials:
 
 ```bash
-java -jar target/featureflip-simple-4.1.3-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/featureflip-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeFeatureflipProviderConfig` registers a `@Primary` `FeatureProvider`, so the Featureflip
@@ -21,7 +21,7 @@ Drop the switch and supply your SDK key:
 
 ```bash
 export FEATUREFLIP_API_KEY=<your-sdk-key>
-java -jar target/featureflip-simple-4.1.3-SNAPSHOT.jar
+java -jar target/featureflip-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.featureflip.*` from `application.yaml`: `api-key` and

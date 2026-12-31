@@ -9,7 +9,7 @@ declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider alongside the env-var provider:
 
 ```bash
-java -jar target/multiprovider-simple-4.1.2-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/multiprovider-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeMultiProviderConfig` registers a `@Primary` `FeatureProvider`, which the

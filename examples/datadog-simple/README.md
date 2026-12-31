@@ -8,7 +8,7 @@ the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no Datadog credentials:
 
 ```bash
-java -jar target/datadog-simple-4.1.3-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/datadog-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeDatadogProviderConfig` registers a `@Primary` `FeatureProvider`, so the Datadog
@@ -23,7 +23,7 @@ Drop the switch and supply your credentials:
 export DD_API_KEY=<your-api-key>
 export DD_APP_KEY=<your-app-key>
 export DD_SITE=datadoghq.com
-java -agentpath:/path/to/dd-java-agent.jar -jar target/datadog-simple-4.1.3-SNAPSHOT.jar
+java -agentpath:/path/to/dd-java-agent.jar -jar target/datadog-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.datadog.*` from `application.yaml`: `api-key`,

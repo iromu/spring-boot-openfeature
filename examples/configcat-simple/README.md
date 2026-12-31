@@ -8,7 +8,7 @@ the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no ConfigCat SDK key:
 
 ```bash
-java -jar target/configcat-simple-4.1.2-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/configcat-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeConfigCatProviderConfig` registers a `@Primary` `FeatureProvider`, so the ConfigCat
@@ -21,7 +21,7 @@ Drop the switch and supply your SDK key:
 
 ```bash
 export CONFIGCAT_SDK_KEY=<your-sdk-key>
-java -jar target/configcat-simple-4.1.2-SNAPSHOT.jar
+java -jar target/configcat-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.config-cat.*` from `application.yaml`: `sdk-key`

@@ -8,7 +8,7 @@ OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no Kameleoon credentials:
 
 ```bash
-java -jar target/kameleoon-simple-4.1.4-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/kameleoon-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeKameleoonProviderConfig` registers a `@Primary` `FeatureProvider`, so the Kameleoon
@@ -23,7 +23,7 @@ Drop the switch and supply a site code plus client credentials:
 export KAMELEOON_SITE_CODE=your-kameleoon-site-code
 export KAMELEOON_CLIENT_ID=your-kameleoon-client-id
 export KAMELEOON_CLIENT_SECRET=your-kameleoon-client-secret
-java -jar target/kameleoon-simple-4.1.4-SNAPSHOT.jar
+java -jar target/kameleoon-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.kameleoon.*` from `application.yaml`: `site-code`,

@@ -8,7 +8,7 @@ through the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no relay proxy:
 
 ```bash
-java -jar target/gofeatureflag-simple-4.1.2-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/gofeatureflag-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeGoFeatureFlagProviderConfig` registers a `@Primary` `FeatureProvider`, so the
@@ -22,7 +22,7 @@ Drop the switch and point at your relay proxy:
 
 ```bash
 export GOFEATUREFLAG_ENDPOINT=https://mydomain.com/gofeatureflagproxy/
-java -jar target/gofeatureflag-simple-4.1.2-SNAPSHOT.jar
+java -jar target/gofeatureflag-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.gofeatureflag.*` from `application.yaml`:
