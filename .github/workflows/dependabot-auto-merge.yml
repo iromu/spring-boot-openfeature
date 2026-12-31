@@ -14,7 +14,7 @@ permissions:
 jobs:
   dependabot:
     runs-on: ubuntu-latest
-    if: github.event.workflow_run.conclusion == 'success' && github.event.pull_request.user.login == 'dependabot[bot]' && github.repository == 'iromu/spring-boot-openfeature'
+    if: github.event.workflow_run.conclusion == 'success' && startsWith(github.event.workflow_run.head_branch, 'dependabot/') && github.repository == 'iromu/spring-boot-openfeature'
     steps:
       - name: Dependabot metadata
         id: metadata
@@ -22,7 +22,13 @@ jobs:
         with:
           github-token: "${{ secrets.GITHUB_TOKEN }}"
       - name: Enable auto-merge for Dependabot PRs
-        run: gh pr merge --auto --merge "$PR_URL"
+        run: |
+          PR_URL=$(gh pr list --head "$BRANCH" --state open --json url --jq '.[0].url')
+          if [ -z "$PR_URL" ]; then
+            echo "No open pull request for branch $BRANCH; nothing to enable."
+            exit 0
+          fi
+          gh pr merge --auto --merge "$PR_URL"
         env:
-          PR_URL: ${{github.event.pull_request.html_url}}
+          BRANCH: ${{ github.event.workflow_run.head_branch }}
           GH_TOKEN: ${{secrets.GITHUB_TOKEN}}
