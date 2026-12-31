@@ -8,7 +8,7 @@ through the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no GrowthBook client key:
 
 ```bash
-java -jar target/growthbook-simple-4.1.2-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/growthbook-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeGrowthBookProviderConfig` registers a `@Primary` `FeatureProvider`, so the
@@ -21,7 +21,7 @@ Drop the switch and supply your client key:
 
 ```bash
 export GROWTHBOOK_CLIENT_KEY=<your-client-key>
-java -jar target/growthbook-simple-4.1.2-SNAPSHOT.jar
+java -jar target/growthbook-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.growthbook.*` from `application.yaml`:

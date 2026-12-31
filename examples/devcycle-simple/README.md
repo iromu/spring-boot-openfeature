@@ -8,7 +8,7 @@ the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no DevCycle service key:
 
 ```bash
-java -jar target/devcycle-simple-4.1.2-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/devcycle-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeDevCycleProviderConfig` registers a `@Primary` `FeatureProvider`, so the
@@ -21,7 +21,7 @@ Drop the switch and supply a server-side SDK key:
 
 ```bash
 export DEV_CYCLE_SERVER_SIDE_KEY=dvc_server_your_project_key
-java -jar target/devcycle-simple-4.1.2-SNAPSHOT.jar
+java -jar target/devcycle-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.devcycle.*` from `application.yaml`:

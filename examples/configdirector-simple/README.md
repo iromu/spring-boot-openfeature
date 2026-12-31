@@ -9,7 +9,7 @@ annotation.
 Boots with an in-memory provider and no ConfigDirector credentials:
 
 ```bash
-java -jar target/configdirector-simple-4.1.4-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/configdirector-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeConfigDirectorProviderConfig` registers a `@Primary` `FeatureProvider`, so
@@ -24,7 +24,7 @@ Drop the switch and provide a server SDK key for your environment:
 export CONFIGDIRECTOR_API_KEY=<your-server-sdk-key>
 # optionally point at a non-default endpoint:
 export CONFIGDIRECTOR_URL=https://api.configdirector.com
-java -jar target/configdirector-simple-4.1.4-SNAPSHOT.jar
+java -jar target/configdirector-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.configdirector.*` from `application.yaml`:

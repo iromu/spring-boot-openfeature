@@ -8,7 +8,7 @@ OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no Mixpanel project token:
 
 ```bash
-java -jar target/mixpanel-simple-4.1.4-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/mixpanel-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeMixpanelProviderConfig` registers a `@Primary` `FeatureProvider`, so the Mixpanel
@@ -21,7 +21,7 @@ Drop the switch and supply your project token:
 
 ```bash
 export MIXPANEL_PROJECT_TOKEN=your-mixpanel-project-token
-java -jar target/mixpanel-simple-4.1.4-SNAPSHOT.jar
+java -jar target/mixpanel-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.mixpanel.*` from `application.yaml`: `project-token`

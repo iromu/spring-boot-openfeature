@@ -8,7 +8,7 @@ the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no CloudBees credentials:
 
 ```bash
-java -jar target/cloudbees-simple-4.1.4-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/cloudbees-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeCloudbeesProviderConfig` registers a `@Primary` `FeatureProvider`, so the
@@ -21,7 +21,7 @@ Drop the switch and supply your app key:
 
 ```bash
 export CLOUDBEES_API_KEY=<your-app-key>
-java -jar target/cloudbees-simple-4.1.4-SNAPSHOT.jar
+java -jar target/cloudbees-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.cloudbees.*` from `application.yaml`:

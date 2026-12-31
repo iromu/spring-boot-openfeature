@@ -8,7 +8,7 @@ OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no Superposition credentials:
 
 ```bash
-java -jar target/superposition-simple-4.1.4-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/superposition-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeSuperpositionProviderConfig` registers a `@Primary` `FeatureProvider`, so the Superposition
@@ -23,7 +23,7 @@ Drop the switch and supply the API token plus organization and workspace IDs:
 export SUPERPOSITION_API_KEY=your-superposition-api-token
 export SUPERPOSITION_ORG_ID=your-superposition-org-id
 export SUPERPOSITION_WORKSPACE_ID=your-superposition-workspace-id
-java -jar target/superposition-simple-4.1.4-SNAPSHOT.jar
+java -jar target/superposition-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.superposition.*` from `application.yaml`: `api-key`,

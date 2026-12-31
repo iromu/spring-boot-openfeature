@@ -8,7 +8,7 @@ the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no environment variables:
 
 ```bash
-java -jar target/envvar-simple-4.1.2-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/envvar-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeEnvVarProviderConfig` registers a `@Primary` `FeatureProvider`, so the EnvVar
@@ -22,7 +22,7 @@ Drop the switch and set env vars matching your flag keys:
 ```bash
 export random-boolean-flag=true
 export my-other-flag=false
-java -jar target/envvar-simple-4.1.2-SNAPSHOT.jar
+java -jar target/envvar-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The `EnvVarProvider` reads flag values directly from the process environment. The

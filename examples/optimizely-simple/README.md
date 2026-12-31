@@ -8,7 +8,7 @@ OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no Optimizely credentials:
 
 ```bash
-java -jar target/optimizely-simple-4.1.2-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/optimizely-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeOptimizelyProviderConfig` registers a `@Primary` `FeatureProvider`, so the Optimizely
@@ -24,7 +24,7 @@ export OPTIMIZELY_SDK_KEY=<your-sdk-key>
 # optional:
 # export OPTIMIZELY_CONFIG_URL=https://config.optimizely.com/api/v4/optimizely/datafile.json
 # export OPTIMIZELY_DATAFILE_AUTH_TOKEN=<token>
-java -jar target/optimizely-simple-4.1.2-SNAPSHOT.jar
+java -jar target/optimizely-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.optimizely.*` from `application.yaml`: either

@@ -8,7 +8,7 @@ through the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no JSON Logic rules:
 
 ```bash
-java -jar target/jsonlogic-simple-4.1.2-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/jsonlogic-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeJsonlogicProviderConfig` registers a `@Primary` `FeatureProvider`, so the JSON
@@ -20,7 +20,7 @@ Logic auto-configuration backs off entirely and no rules file is read.
 Drop the switch and point at a rules file:
 
 ```bash
-java -jar target/jsonlogic-simple-4.1.2-SNAPSHOT.jar --spring.openfeature.json-logic.filename=classpath:rules.json
+java -jar target/jsonlogic-simple-4.2.0-SNAPSHOT.jar --spring.openfeature.json-logic.filename=classpath:rules.json
 ```
 
 The starter reads `spring.openfeature.json-logic.filename` from `application.yaml`.

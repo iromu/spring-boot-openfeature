@@ -8,7 +8,7 @@ the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no VWO credentials:
 
 ```bash
-java -jar target/vwo-simple-4.1.4-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/vwo-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeVwoProviderConfig` registers a `@Primary` `FeatureProvider`, so the VWO
@@ -22,7 +22,7 @@ Drop the switch and supply your account ID and API key:
 ```bash
 export VWO_ACCOUNT_ID=<your-account-id>
 export VWO_API_KEY=<your-api-key>
-java -jar target/vwo-simple-4.1.4-SNAPSHOT.jar
+java -jar target/vwo-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.vwo.*` from `application.yaml`:

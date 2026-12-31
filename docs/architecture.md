@@ -2,8 +2,8 @@
 
 **Spring Boot OpenFeature** (`org.iromu.openfeature:spring-boot-openfeature`, a `pom` aggregator) is a
 Spring Boot starter library that wires the [OpenFeature](https://openfeature.dev/) Java SDK into a Spring
-Boot application. Java 17, Spring Boot 4.1.2 (`spring-boot.version`), OpenFeature SDK 1.23.0
-(`sdk.version`), project version `4.1.5-SNAPSHOT` (`revision`). It is a library, not an application — the
+Boot application. Java 17, Spring Boot 4.2.1 (`spring-boot.version`), OpenFeature SDK 1.23.0
+(`sdk.version`), project version `4.2.0-SNAPSHOT` (`revision`). It is a library, not an application — the
 runnable apps live in the separate [examples](../examples) reactor.
 
 ## Consumer contract
@@ -147,8 +147,8 @@ authentication it returns `Optional.empty()` and leaves the context untouched.
 
 ## Examples reactor
 
-`examples/` is a **separate Maven reactor**: its parent is `spring-boot-starter-parent` (4.1.1), not the
-root aggregator POM, and it has its own `${revision}` (currently `4.1.4-SNAPSHOT`) feeding
+`examples/` is a **separate Maven reactor**: its parent is `spring-boot-starter-parent` (4.2.1), not the
+root aggregator POM, and it has its own `${revision}` (currently `4.2.0-SNAPSHOT`) feeding
 `spring-boot-openfeature.version`. The root POM only mounts it under `-P examples`; CI does not build it.
 Consequences:
 

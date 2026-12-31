@@ -8,7 +8,7 @@ OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no remote-evaluation server:
 
 ```bash
-java -jar target/ofrep-simple-4.1.2-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/ofrep-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeOfrepProviderConfig` registers a `@Primary` `FeatureProvider`, so the OFREP
@@ -21,7 +21,7 @@ Drop the switch and supply the endpoint:
 
 ```bash
 export OFREP_BASE_URL=https://flags.example.com/ofrep
-java -jar target/ofrep-simple-4.1.2-SNAPSHOT.jar
+java -jar target/ofrep-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.ofrep.*` from `application.yaml`: `base-url`

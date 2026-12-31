@@ -8,7 +8,7 @@ the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no flagd endpoint:
 
 ```bash
-java -jar target/flagd-simple-4.1.2-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/flagd-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeFlagdProviderConfig` registers a `@Primary` `FeatureProvider`, so the flagd
@@ -22,7 +22,7 @@ Drop the switch and point at your flagd server:
 ```bash
 export FLAGD_HOST=localhost
 export FLAGD_PORT=8015
-java -jar target/flagd-simple-4.1.2-SNAPSHOT.jar
+java -jar target/flagd-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.flagd.*` from `application.yaml`: `resolver-type`

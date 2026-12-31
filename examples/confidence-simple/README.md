@@ -8,7 +8,7 @@ the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no Confidence credentials:
 
 ```bash
-java -jar target/confidence-simple-4.1.4-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/confidence-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeConfidenceProviderConfig` registers a `@Primary` `FeatureProvider`, so the Confidence
@@ -21,7 +21,7 @@ Drop the switch and supply your API token:
 
 ```bash
 export CONFIDENCE_API_TOKEN=<your-api-token>
-java -jar target/confidence-simple-4.1.4-SNAPSHOT.jar
+java -jar target/confidence-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.confidence.*` from `application.yaml`: `api-token` and

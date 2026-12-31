@@ -8,7 +8,7 @@ the OpenFeature `Client` and the declarative `@ToggleOnFlag` annotation.
 Boots with an in-memory provider and no LaunchDarkly service key:
 
 ```bash
-java -jar target/launchdarkly-simple-4.1.2-SNAPSHOT.jar --example.fake-provider=true
+java -jar target/launchdarkly-simple-4.2.0-SNAPSHOT.jar --example.fake-provider=true
 ```
 
 `FakeLaunchDarklyProviderConfig` registers a `@Primary` `FeatureProvider`, so the
@@ -21,7 +21,7 @@ Drop the switch and supply a server-side SDK key:
 
 ```bash
 export LAUNCHDARKLY_SERVICE_KEY=sk-your-project-1-your-key
-java -jar target/launchdarkly-simple-4.1.2-SNAPSHOT.jar
+java -jar target/launchdarkly-simple-4.2.0-SNAPSHOT.jar
 ```
 
 The starter reads `spring.openfeature.launchdarkly.*` from `application.yaml`:
