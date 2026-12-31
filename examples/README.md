@@ -37,6 +37,24 @@ feature-flag service. Enable it with the `example.fake-provider` flag:
 Otherwise each app reads its provider settings from `application.yaml` (typically via environment
 variables, e.g. `CONFIGDIRECTOR_API_KEY`, `GCP_PROJECT_ID`).
 
+## Endpoints
+
+`unleash-simple` (port `9998`) and every `<provider>-simple` app (port `9999`) share a common
+controller shape under `/feature`:
+
+- `GET /feature/{name}` — boolean value of the flag `name`
+- `GET /feature/greet/{name}` — evaluates `random-boolean-flag` through `@ToggleOnFlag` and
+  returns "Hello …" or the fallback "HELLO …", depending on the flag's current state
+- toggle endpoint — `GET /feature/toggle/{name}` in the `<provider>-simple` apps flips `random-boolean-flag`
+  (fake-provider mode only; otherwise it fails with "Toggling is only available with
+  --example.fake-provider=true"); `GET /feature/toggle?name={name}` in `unleash-simple`. In the two
+  Unleash apps, `greet` flips the flag on every call itself, so its response alternates between
+  the two branches
+
+`unleash-advanced` (port `9999`) adds two user-targeted endpoints for a `users-flag` evaluated
+against a `userId` context attribute: `GET /feature/user/{id}` (plain `Client` call) and
+`GET /feature/annotated/user/{id}` (same evaluation through `@ToggleOnFlag`).
+
 ## Native image
 
 `unleash-advanced` is compiled to a GraalVM native image by the helper scripts in this directory
