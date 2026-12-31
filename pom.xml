@@ -86,7 +86,7 @@
   </modules>
 
   <properties>
-    <revision>4.1.5</revision>
+    <revision>4.1.6-SNAPSHOT</revision>
     <java.version>17</java.version>
 
     <maven.compiler.source>${java.version}</maven.compiler.source>
