@@ -160,28 +160,28 @@ each starter's README documents its full configuration surface.
 | ConfigCat      | 0.2.1        | `spring-boot-starter-openfeature-configcat`  | [README](spring-boot-starter-openfeature-configcat/README.md) |
 | ConfigDirector | 1.4.0        | `spring-boot-starter-openfeature-configdirector` | [README](spring-boot-starter-openfeature-configdirector/README.md) |
 | Confidence     | 0.7.0        | `spring-boot-starter-openfeature-confidence` | [README](spring-boot-starter-openfeature-confidence/README.md) |
-| Datadog        | 1.68.1       | `spring-boot-starter-openfeature-datadog`    | [README](spring-boot-starter-openfeature-datadog/README.md) |
+| Datadog        | 1.70.0       | `spring-boot-starter-openfeature-datadog`    | [README](spring-boot-starter-openfeature-datadog/README.md) |
 | DevCycle       | 2.10.1       | `spring-boot-starter-openfeature-devcycle`   | [README](spring-boot-starter-openfeature-devcycle/README.md) |
 | Env Var        | 0.0.12       | `spring-boot-starter-openfeature-envvar`     | [README](spring-boot-starter-openfeature-envvar/README.md) |
-| FeatBit        | 1.0.0        | `spring-boot-starter-openfeature-featbit`    | [README](spring-boot-starter-openfeature-featbit/README.md) |
-| Featureflip    | 0.2.2        | `spring-boot-starter-openfeature-featureflip` | [README](spring-boot-starter-openfeature-featureflip/README.md) |
-| flagd          | 0.15.0       | `spring-boot-starter-openfeature-flagd`      | [README](spring-boot-starter-openfeature-flagd/README.md) |
+| FeatBit        | 2.0.1        | `spring-boot-starter-openfeature-featbit`    | [README](spring-boot-starter-openfeature-featbit/README.md) |
+| Featureflip    | 0.2.3        | `spring-boot-starter-openfeature-featureflip` | [README](spring-boot-starter-openfeature-featureflip/README.md) |
+| flagd          | 0.15.1       | `spring-boot-starter-openfeature-flagd`      | [README](spring-boot-starter-openfeature-flagd/README.md) |
 | Flagsmith      | 0.0.13       | `spring-boot-starter-openfeature-flagsmith`  | [README](spring-boot-starter-openfeature-flagsmith/README.md) |
 | Flipt          | 0.1.4        | `spring-boot-starter-openfeature-flipt`      | [README](spring-boot-starter-openfeature-flipt/README.md) |
 | GCP            | 0.0.2        | `spring-boot-starter-openfeature-gcp`        | [README](spring-boot-starter-openfeature-gcp/README.md) |
-| GoFeatureFlag  | 2.0.2        | `spring-boot-starter-openfeature-gofeatureflag` | [README](spring-boot-starter-openfeature-gofeatureflag/README.md) |
+| GoFeatureFlag  | 2.3.0        | `spring-boot-starter-openfeature-gofeatureflag` | [README](spring-boot-starter-openfeature-gofeatureflag/README.md) |
 | GrowthBook     | 0.0.2        | `spring-boot-starter-openfeature-growthbook` | [README](spring-boot-starter-openfeature-growthbook/README.md) |
 | JsonLogic      | 1.3.0        | `spring-boot-starter-openfeature-jsonlogic`  | [README](spring-boot-starter-openfeature-jsonlogic/README.md) |
 | Kameleoon      | 0.0.1        | `spring-boot-starter-openfeature-kameleoon`  | [README](spring-boot-starter-openfeature-kameleoon/README.md) |
-| LaunchDarkly   | 2.0.0        | `spring-boot-starter-openfeature-launchdarkly` | [README](spring-boot-starter-openfeature-launchdarkly/README.md) |
-| Mixpanel       | 0.2.0        | `spring-boot-starter-openfeature-mixpanel`   | [README](spring-boot-starter-openfeature-mixpanel/README.md) |
+| LaunchDarkly   | 2.1.0        | `spring-boot-starter-openfeature-launchdarkly` | [README](spring-boot-starter-openfeature-launchdarkly/README.md) |
+| Mixpanel       | 0.3.1        | `spring-boot-starter-openfeature-mixpanel`   | [README](spring-boot-starter-openfeature-mixpanel/README.md) |
 | Multi-Provider | 0.0.3        | `spring-boot-starter-openfeature-multiprovider` | [README](spring-boot-starter-openfeature-multiprovider/README.md) |
 | Octopus Deploy | 2.1.0        | `spring-boot-starter-openfeature-octopusdeploy` | [README](spring-boot-starter-openfeature-octopusdeploy/README.md) |
 | OFREP          | 0.0.2        | `spring-boot-starter-openfeature-ofrep`      | [README](spring-boot-starter-openfeature-ofrep/README.md) |
 | Optimizely     | 1.0.0        | `spring-boot-starter-openfeature-optimizely` | [README](spring-boot-starter-openfeature-optimizely/README.md) |
-| Split          | 1.2.2        | `spring-boot-starter-openfeature-split`      | [README](spring-boot-starter-openfeature-split/README.md) |
+| Split          | 1.3.0        | `spring-boot-starter-openfeature-split`      | [README](spring-boot-starter-openfeature-split/README.md) |
 | Statsig        | 0.2.1        | `spring-boot-starter-openfeature-statsig`    | [README](spring-boot-starter-openfeature-statsig/README.md) |
-| Superposition  | 0.118.2      | `spring-boot-starter-openfeature-superposition` | [README](spring-boot-starter-openfeature-superposition/README.md) |
+| Superposition  | 0.122.0      | `spring-boot-starter-openfeature-superposition` | [README](spring-boot-starter-openfeature-superposition/README.md) |
 | Unleash        | 0.1.3-alpha  | `spring-boot-starter-openfeature-unleash`    | [README](spring-boot-starter-openfeature-unleash/README.md) |
 
 To switch providers, replace the starter dependency and configure the new provider as described in
