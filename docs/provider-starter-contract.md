@@ -4,9 +4,9 @@ The contract every `spring-boot-starter-openfeature-<provider>` module MUST sati
 
 ## Scope
 
-This page governs the **18 provider starters** that were specified under OpenSpec:
+This page governs the **17 provider starters** that were specified under OpenSpec:
 
-`ageris`, `cloudbees`, `confidence`, `configdirector`, `datadog`, `devcycle`, `featbit`, `featureflip`, `gcp`, `kameleoon`, `launchdarkly`, `mixpanel`, `octopusdeploy`, `ofrep`, `optimizely`, `split`, `superposition`, `vwo`.
+`ageris`, `cloudbees`, `confidence`, `configdirector`, `datadog`, `devcycle`, `featbit`, `featureflip`, `gcp`, `kameleoon`, `launchdarkly`, `mixpanel`, `octopusdeploy`, `ofrep`, `optimizely`, `split`, `superposition`.
 
 The **11 earlier starters** — `configcat`, `envvar`, `flagd`, `flagsmith`, `flipt`, `gofeatureflag`, `jsonlogic`, `multiprovider`, `statsig`, `unleash`, `growthbook` — follow the same pattern but predate the spec set and are not covered by its wording. For those, the module `README.md` is authoritative.
 
@@ -50,7 +50,6 @@ Coordinates and version properties are from the root `pom.xml` `<properties>` an
 | [Optimizely](../spring-boot-starter-openfeature-optimizely/README.md) | `…-optimizely` | `dev.openfeature.contrib.providers:optimizely` (`optimizely.version`) + `com.optimizely.ab:core-api` / `core-httpclient-impl` (`optimizely-sdk.version`) + `org.json:json` (`json.version`) | None mandatory: `datafile` (local) **or** `sdk-key` (remote), with `datafile-auth-token`, `config-url`, `poll-interval` | **Disabled starter MUST NOT construct the vendor provider** — construction starts vendor machinery. The `HttpProjectConfigManager` (which starts a polling manager when built) is created only when `sdk-key` is set. `org.json` is declared explicitly because `core-api` omits it (otherwise `NoSuchMethodError` on `JSONObject.keySet()`). |
 | [Split](../spring-boot-starter-openfeature-split/README.md) | `…-split` | `io.split.openfeature:split-openfeature-provider` (`split-openfeature.version`) + `io.split.client:java-client` (`split-java-client.version`) | `authorization-key`; optional `domain` | `SplitFactoryBuilder.build(...)` runs inside the provider bean, so the factory and its background traffic start at context refresh; failure surfaces as "Unable to create the Split factory". Customizer targets `SplitClientConfig.Builder`. |
 | [Superposition](../spring-boot-starter-openfeature-superposition/README.md) | `…-superposition` | `io.juspay.superposition:openfeature-provider` (`superposition-openfeature.version`) | `api-key`, `org-id`, `workspace-id`; `endpoint` and `refresh-timeout-millis` / `refresh-interval-millis` have code defaults | Provider ships in Juspay's Superposition Java client and pulls an older `dev.openfeature:sdk` → lockstep pin. |
-| [VWO](../spring-boot-starter-openfeature-vwo/README.md) | `…-vwo` | `com.vwo.sdk:vwo-openfeature-provider-java` (`vwo-openfeature.version`) + `com.vwo.sdk:vwo-fme-java-sdk` (`vwo-fme-java-sdk.version`) | `account-id` (must parse as a number), `api-key` | A non-numeric `account-id` fails fast naming the bad value; the vendor client must not be left silently uninitialized. FME SDK declared explicitly (provider ships it at *runtime* scope; starter compiles against `com.vwo.VWO`). Provider pins an older SDK → lockstep pin. |
 
 ## Adding a new provider starter
 

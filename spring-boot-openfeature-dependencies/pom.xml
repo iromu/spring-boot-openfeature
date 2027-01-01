@@ -243,16 +243,6 @@
                 <version>${octopusdeploy-openfeature.version}</version>
             </dependency>
             <dependency>
-                <groupId>com.vwo.sdk</groupId>
-                <artifactId>vwo-openfeature-provider-java</artifactId>
-                <version>${vwo-openfeature.version}</version>
-            </dependency>
-            <dependency>
-                <groupId>com.vwo.sdk</groupId>
-                <artifactId>vwo-fme-java-sdk</artifactId>
-                <version>${vwo-fme-java-sdk.version}</version>
-            </dependency>
-            <dependency>
                 <groupId>io.juspay.superposition</groupId>
                 <artifactId>openfeature-provider</artifactId>
                 <version>${superposition-openfeature.version}</version>

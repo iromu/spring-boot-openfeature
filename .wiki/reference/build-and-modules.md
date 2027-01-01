@@ -76,7 +76,6 @@ Every provider starter has a runnable `<provider>-simple` example under `example
 - `kameleoon-simple` — the Kameleoon starter (vendor-published provider, added 2026-11-09).
 - `confidence-simple` — the Confidence starter (vendor-published provider, added 2026-11-09).
 - `octopusdeploy-simple` — the Octopus Deploy starter (vendor-published provider, added 2026-11-09).
-- `vwo-simple` — the VWO starter (vendor-published provider, added 2026-11-09).
 - `superposition-simple` — the Superposition starter (vendor-published provider, added 2026-11-09).
 - `ageris-simple` — the Ageris starter (vendor-published, file-based provider, added 2026-11-10).
 - `cloudbees-simple` — the CloudBees starter (vendor-published provider, added 2026-11-10).

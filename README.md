@@ -18,7 +18,7 @@ flag backends means swapping one dependency.
   the classpath, `userId` and `authorities` join every evaluation context automatically.
 - **Declarative flags** — `@ToggleOnFlag` gates a method or class on a flag: SpEL attributes feed
   the evaluation context and `orElse` names a fallback method.
-- **29 provider starters** — one per backend (Unleash, LaunchDarkly, Flagsmith, Statsig, …), each
+- **28 provider starters** — one per backend (Unleash, LaunchDarkly, Flagsmith, Statsig, …), each
   configured under its own `spring.openfeature.<provider>.*` prefix.
 
 ## Getting Started
@@ -183,14 +183,13 @@ each starter's README documents its full configuration surface.
 | Statsig        | 0.2.1        | `spring-boot-starter-openfeature-statsig`    | [README](spring-boot-starter-openfeature-statsig/README.md) |
 | Superposition  | 0.118.2      | `spring-boot-starter-openfeature-superposition` | [README](spring-boot-starter-openfeature-superposition/README.md) |
 | Unleash        | 0.1.3-alpha  | `spring-boot-starter-openfeature-unleash`    | [README](spring-boot-starter-openfeature-unleash/README.md) |
-| VWO            | 1.0.0        | `spring-boot-starter-openfeature-vwo`        | [README](spring-boot-starter-openfeature-vwo/README.md) |
 
 To switch providers, replace the starter dependency and configure the new provider as described in
 its README.
 
 ## Example Applications
 
-The [`examples/`](examples) directory holds thirty runnable Spring Boot apps: one per provider plus
+The [`examples/`](examples) directory holds twenty-nine runnable Spring Boot apps: one per provider plus
 `unleash-advanced`. They resolve the starters from the snapshot repository, so no root build is
 needed.
 

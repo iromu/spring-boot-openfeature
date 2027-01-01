@@ -117,11 +117,6 @@ following components.
    Licensed under the Apache License, Version 2.0.
 
 
-   VWO OpenFeature provider and FME Java SDK
-   (com.vwo.sdk:vwo-openfeature-provider-java, com.vwo.sdk:vwo-fme-java-sdk)
-
-   Licensed under the Apache License, Version 2.0.
-
 
    Superposition OpenFeature provider (Juspay)
    (io.juspay.superposition:openfeature-provider)

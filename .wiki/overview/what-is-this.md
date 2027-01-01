@@ -24,8 +24,8 @@ The root `pom.xml` (aggregator, artifact `org.iromu.openfeature:spring-boot-open
 | `spring-boot-openfeature-autoconfigure` | Generic auto-config: `ClientAutoConfiguration` (the `Client` bean), `OpenFeatureAPIAutoConfiguration` (SDK singleton + event logging), `SecurityAutoConfiguration` (auth-aware evaluation context) |
 | `spring-boot-starter-openfeature` | Base starter (`pom` packaging) pulling in the generic auto-config |
 | `spring-boot-openfeature-dependencies` | BOM pinning SDK + provider versions |
-| `spring-boot-starter-openfeature-<provider>` | One module per backend: `unleash`, `configcat`, `envvar`, `flagd`, `flagsmith`, `flipt`, `gofeatureflag`, `jsonlogic`, `multiprovider`, `statsig`, `growthbook`, `gcp`, `ofrep`, `optimizely`, `launchdarkly`, `datadog`, `split`, `devcycle`, `featbit`, `featureflip`, `mixpanel`, `kameleoon`, `confidence`, `octopusdeploy`, `vwo`, `superposition`, `ageris`, `cloudbees`, `configdirector` |
-| `examples` (separate reactor, `-P examples`) | 30 runnable apps: `unleash-simple`, `unleash-advanced`, and one `<provider>-simple` per remaining provider — full list in [[reference/build-and-modules]] |
+| `spring-boot-starter-openfeature-<provider>` | One module per backend: `unleash`, `configcat`, `envvar`, `flagd`, `flagsmith`, `flipt`, `gofeatureflag`, `jsonlogic`, `multiprovider`, `statsig`, `growthbook`, `gcp`, `ofrep`, `optimizely`, `launchdarkly`, `datadog`, `split`, `devcycle`, `featbit`, `featureflip`, `mixpanel`, `kameleoon`, `confidence`, `octopusdeploy`, `superposition`, `ageris`, `cloudbees`, `configdirector` |
+| `examples` (separate reactor, `-P examples`) | 29 runnable apps: `unleash-simple`, `unleash-advanced`, and one `<provider>-simple` per remaining provider — full list in [[reference/build-and-modules]] |
 
 ## Who uses what
 
