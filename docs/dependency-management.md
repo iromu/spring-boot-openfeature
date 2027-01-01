@@ -45,6 +45,7 @@ Recorded findings; re-verify against the pom before acting (see [backlog.md](bac
 | `com.github.growthbook:growthbook-openfeature-provider-java` | `0.0.2` | Published to **JitPack only**, not Maven Central. Dependabot is blind to it (its maven ecosystem checks Central); the root pom declares the `jitpack.io` repository to resolve it. Needs manual watching on a GrowthBook release. | 2026-11-10 audit |
 | `com.kameleoon:kameleoon-openfeature-java` / `kameleoon-client-java` | `0.0.1` / `4.25.0` | Kameleoon's SDK and OpenFeature provider are **GPL-3.0** (copyleft), unlike the Apache-2.0 rest of the fleet. Not a build block — a licensing consideration to surface to consumers of that starter. | 2026-11-10 audit |
 | `com.squareup.okhttp3:okhttp-eventsource` (transitive, Unleash classpath) | `4.3.0` (unmanaged) | Cross-major coordinate outside the `okhttp-bom` `5.5.x` floor; its OkHttp symbols were verified present under `5.5.0`, so it is a hardening follow-up, not a shipped defect. Tracked from the spec's §7 note. | 2026-09-14 |
+| `com.puppycrawl.tools:checkstyle` (plugin tooling) | `12.3.1` | **Hard ceiling on JDK 17.** The version audit flags this coordinate as behind (latest `14.6.0`), but every 13.x/14.x release is compiled for Java 21 (class-file major 65), so bumping the pin fails on the JDK 17 build with `UnsupportedClassVersionError` (empirically verified for 13.11.0 and 14.6.0 on 2027-01-01). `12.3.1` is the latest 12.x. Only a build-wide move to JDK 21 unlocks 14.x. | 2027-01-01 investigation |
 
 ## How updates are proposed
 
