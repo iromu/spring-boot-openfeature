@@ -146,10 +146,10 @@
          ships inside the DevCycle Java server SDK. -->
     <devcycle-openfeature.version>2.10.1</devcycle-openfeature.version>
 
-    <featbit-openfeature.version>1.0.0</featbit-openfeature.version>
-    <!-- Declared explicitly (not transitively): the provider publishes the FeatBit SDK in an
-         open version range, and the starter compiles against FBConfig. -->
-    <featbit-java-sdk.version>1.5.0</featbit-java-sdk.version>
+    <featbit-openfeature.version>2.0.1</featbit-openfeature.version>
+    <!-- Declared explicitly (not transitively): the provider publishes the FeatBit SDK as the
+         bounded range [1.6.0,2.0.0), and the starter compiles against FBConfig. -->
+    <featbit-java-sdk.version>1.6.0</featbit-java-sdk.version>
     <featureflip-openfeature.version>0.2.3</featureflip-openfeature.version>
 
     <!-- The Mixpanel OpenFeature provider (com.mixpanel.openfeature.MixpanelProvider) ships

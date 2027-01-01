@@ -69,8 +69,8 @@
             <groupId>co.featbit</groupId>
             <artifactId>featbit-openfeature-provider-java-server</artifactId>
         </dependency>
-        <!-- The provider declares the FeatBit SDK (which holds FBConfig) as an open version
-             range and the OpenFeature SDK as the range [1.7.0,2.0.0); declare both explicitly
+        <!-- The provider declares the FeatBit SDK (which holds FBConfig) as the range
+             [1.6.0,2.0.0) and the OpenFeature SDK as [1.16.0,2.0.0); declare both explicitly
              so the starter compiles against FBConfig deterministically and the OpenFeature SDK
              stays at the repo-pinned sdk.version (lockstep). -->
         <dependency>
