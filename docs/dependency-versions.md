@@ -1,6 +1,6 @@
 # Maven plugin and dependency version audit
 
-Generated 2027-01-01 10:20:29 from the repository's own build metadata by the version-audit
+Generated 2027-01-01 14:40:01 from the repository's own build metadata by the version-audit
 scripts (`step1_coords.py` harvests coordinates from the POMs, `step2_download.py`
 fetches the repository metadata, `step3_doc.py` renders this file).
 
@@ -86,8 +86,8 @@ coordinate stands against the repository.
 | `datadog-openfeature.version` | `1.70.0` | `com.datadoghq:dd-openfeature` | `1.70.0` | `1.70.0` | `1.70.0` | current |
 | `devcycle-openfeature.version` | `2.10.1` | `com.devcycle:java-server-sdk` | `2.10.1` | `2.10.1` | `2.10.1` | current |
 | `env-var.version` | `0.0.12` | `dev.openfeature.contrib.providers:env-var` | `0.0.12` | `0.0.12` | `0.0.12` | current |
-| `featbit-java-sdk.version` | `1.5.0` | `co.featbit:featbit-java-sdk` | `1.6.0` | `1.6.0` | `1.6.0` | **behind** |
-| `featbit-openfeature.version` | `1.0.0` | `co.featbit:featbit-openfeature-provider-java-server` | `2.0.1` | `2.0.1` | `2.0.1` | **behind** |
+| `featbit-java-sdk.version` | `1.6.0` | `co.featbit:featbit-java-sdk` | `1.6.0` | `1.6.0` | `1.6.0` | current |
+| `featbit-openfeature.version` | `2.0.1` | `co.featbit:featbit-openfeature-provider-java-server` | `2.0.1` | `2.0.1` | `2.0.1` | current |
 | `featureflip-openfeature.version` | `0.2.3` | `io.featureflip:featureflip-openfeature` | `0.2.3` | `0.2.3` | `0.2.3` | current |
 | `flagd.version` | `0.15.1` | `dev.openfeature.contrib.providers:flagd` | `0.15.1` | `0.15.1` | `0.15.1` | current |
 | `flagsmith-java-client.version` | `8.6.0` | `com.flagsmith:flagsmith-java-client` | `8.6.0` | `8.6.0` | `8.6.0` | current |
@@ -104,8 +104,8 @@ coordinate stands against the repository.
 | `jsonlogic-eval-provider.version` | `1.3.0` | `dev.openfeature.contrib.providers:jsonlogic-eval-provider` | `1.3.0` | `1.3.0` | `1.3.0` | current |
 | `kameleoon-client-java.version` | `4.28.1` | `com.kameleoon:kameleoon-client-java` | `4.28.1` | `4.28.1` | `4.28.1` | current |
 | `kameleoon-openfeature.version` | `0.0.1` | `com.kameleoon:kameleoon-openfeature-java` | `0.0.1` | `0.0.1` | `0.0.1` | current |
-| `launchdarkly-java-server-sdk.version` | `7.17.5` | `com.launchdarkly:launchdarkly-java-server-sdk` | `7.20.0` | `7.20.0` | `7.20.0` | **behind** |
-| `launchdarkly-openfeature.version` | `2.0.0` | `com.launchdarkly:launchdarkly-openfeature-serverprovider` | `2.1.0` | `2.1.0` | `2.1.0` | **behind** |
+| `launchdarkly-java-server-sdk.version` | `7.20.0` | `com.launchdarkly:launchdarkly-java-server-sdk` | `7.20.0` | `7.20.0` | `7.20.0` | current |
+| `launchdarkly-openfeature.version` | `2.1.0` | `com.launchdarkly:launchdarkly-openfeature-serverprovider` | `2.1.0` | `2.1.0` | `2.1.0` | current |
 | `mixpanel-openfeature.version` | `0.3.1` | `com.mixpanel:mixpanel-java-openfeature` | `0.3.1` | `0.3.1` | `0.3.1` | current |
 | `multiprovider.version` | `0.0.3` | `dev.openfeature.contrib.providers:multiprovider` | `0.0.3` | `0.0.3` | `0.0.3` | current |
 | `octopusdeploy-openfeature.version` | `2.1.0` | `com.octopus.openfeature:octopus-openfeature-provider` | `2.1.0` | `2.1.0` | `2.1.0` | current |
@@ -300,8 +300,8 @@ Direct dependencies the reactor declares itself.
 
 | Coordinate | pinned | in use | scopes | release (repo) | latest plain | latest any | verdict | repo |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `co.featbit:featbit-java-sdk` | `1.5.0` *(declared as* `${featbit-java-sdk.version}`*)* | `1.5.0` | compile | `1.6.0` | `1.6.0` | `1.6.0` | **behind** | central |
-| `co.featbit:featbit-openfeature-provider-java-server` | `1.0.0` *(declared as* `${featbit-openfeature.version}`*)* | `1.0.0` | compile | `2.0.1` | `2.0.1` | `2.0.1` | **behind** | central |
+| `co.featbit:featbit-java-sdk` | `1.6.0` *(declared as* `${featbit-java-sdk.version}`*)* | `1.6.0` | compile | `1.6.0` | `1.6.0` | `1.6.0` | current | central |
+| `co.featbit:featbit-openfeature-provider-java-server` | `2.0.1` *(declared as* `${featbit-openfeature.version}`*)* | `2.0.1` | compile | `2.0.1` | `2.0.1` | `2.0.1` | current | central |
 | `com.cloudbees.openfeature:cloudbees-openfeature-provider` | `1.0.1` *(declared as* `${cloudbees-openfeature.version}`*)* | `1.0.1` | compile | `1.0.1` | `1.0.1` | `1.0.1` | current | central |
 | `com.configdirector:configdirector-openfeature-server-provider` | `1.4.0` *(declared as* `${configdirector-openfeature.version}`*)* | `1.4.0` | compile | `1.4.0` | `1.4.0` | `1.4.0` | current | central |
 | `com.datadoghq:dd-openfeature` | `1.70.0` *(declared as* `${datadog-openfeature.version}`*)* | `1.70.0` | compile | `1.70.0` | `1.70.0` | `1.70.0` | current | central |
@@ -313,8 +313,8 @@ Direct dependencies the reactor declares itself.
 | `com.google.cloud:google-cloud-secretmanager` | `2.106.0` *(declared as* `${google-cloud-secretmanager.version}`*)* | `2.106.0` | compile | `2.106.0` | `2.106.0` | `2.106.0` | current | central |
 | `com.kameleoon:kameleoon-client-java` | `4.28.1` *(declared as* `${kameleoon-client-java.version}`*)* | `4.28.1` | compile | `4.28.1` | `4.28.1` | `4.28.1` | current | central |
 | `com.kameleoon:kameleoon-openfeature-java` | `0.0.1` *(declared as* `${kameleoon-openfeature.version}`*)* | `0.0.1` | compile | `0.0.1` | `0.0.1` | `0.0.1` | current | central |
-| `com.launchdarkly:launchdarkly-java-server-sdk` | `7.17.5` *(declared as* `${launchdarkly-java-server-sdk.version}`*)* | `7.17.5` | compile | `7.20.0` | `7.20.0` | `7.20.0` | **behind** | central |
-| `com.launchdarkly:launchdarkly-openfeature-serverprovider` | `2.0.0` *(declared as* `${launchdarkly-openfeature.version}`*)* | `2.0.0` | compile | `2.1.0` | `2.1.0` | `2.1.0` | **behind** | central |
+| `com.launchdarkly:launchdarkly-java-server-sdk` | `7.20.0` *(declared as* `${launchdarkly-java-server-sdk.version}`*)* | `7.20.0` | compile | `7.20.0` | `7.20.0` | `7.20.0` | current | central |
+| `com.launchdarkly:launchdarkly-openfeature-serverprovider` | `2.1.0` *(declared as* `${launchdarkly-openfeature.version}`*)* | `2.1.0` | compile | `2.1.0` | `2.1.0` | `2.1.0` | current | central |
 | `com.mixpanel:mixpanel-java-openfeature` | `0.3.1` *(declared as* `${mixpanel-openfeature.version}`*)* | `0.3.1` | compile | `0.3.1` | `0.3.1` | `0.3.1` | current | central |
 | `com.octopus.openfeature:octopus-openfeature-provider` | `2.1.0` *(declared as* `${octopusdeploy-openfeature.version}`*)* | `2.1.0` | compile | `2.1.0` | `2.1.0` | `2.1.0` | current | central |
 | `com.optimizely.ab:core-api` | `4.7.0` *(declared as* `${optimizely-sdk.version}`*)* | `4.7.0` | compile | `4.7.0` | `4.7.0` | `4.7.0` | current | central |
@@ -363,11 +363,7 @@ Direct dependencies the reactor declares itself.
 
 Behind the latest plain release:
 
-- `co.featbit:featbit-java-sdk`: pinned `1.5.0`, latest plain `1.6.0`
-- `co.featbit:featbit-openfeature-provider-java-server`: pinned `1.0.0`, latest plain `2.0.1`
 - `com.github.growthbook:growthbook-sdk-java`: pinned `0.12.0`, latest plain `0.13.2`
-- `com.launchdarkly:launchdarkly-java-server-sdk`: pinned `7.17.5`, latest plain `7.20.0`
-- `com.launchdarkly:launchdarkly-openfeature-serverprovider`: pinned `2.0.0`, latest plain `2.1.0`
 - `com.puppycrawl.tools:checkstyle`: pinned `12.3.1`, latest plain `14.6.0`
 
 ### Reactor-internal coordinates
@@ -411,14 +407,14 @@ Built by this project, so no repository "latest" applies.
 ## Appendix A - full resolved dependency closure
 
 Every external coordinate appearing in the resolved closure of the reactor:
-**291** coordinates, of which **116** sit behind the latest plain release.
+**291** coordinates, of which **112** sit behind the latest plain release.
 
 | Coordinate | in use | scopes | release (repo) | latest plain | latest any | verdict | repo |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `ch.qos.logback:logback-classic` | `1.6.8` | compile | `1.6.10` | `1.6.10` | `1.6.10` | **behind** | central |
 | `ch.qos.logback:logback-core` | `1.6.8` | compile | `1.6.10` | `1.6.10` | `1.6.10` | **behind** | central |
-| `co.featbit:featbit-java-sdk` | `1.5.0` | compile | `1.6.0` | `1.6.0` | `1.6.0` | **behind** | central |
-| `co.featbit:featbit-openfeature-provider-java-server` | `1.0.0` | compile | `2.0.1` | `2.0.1` | `2.0.1` | **behind** | central |
+| `co.featbit:featbit-java-sdk` | `1.6.0` | compile | `1.6.0` | `1.6.0` | `1.6.0` | current | central |
+| `co.featbit:featbit-openfeature-provider-java-server` | `2.0.1` | compile | `2.0.1` | `2.0.1` | `2.0.1` | current | central |
 | `com.alibaba:transmittable-thread-local` | `2.12.6` | compile | `2.14.5` | `2.14.5` | `2.14.5` | **behind** | central |
 | `com.cloudbees.openfeature:cloudbees-openfeature-provider` | `1.0.1` | compile | `1.0.1` | `1.0.1` | `1.0.1` | current | central |
 | `com.configcat:configcat-java-client` | `9.4.3` | compile | `10.1.0` | `10.1.0` | `10.1.0` | **behind** | central |
@@ -481,9 +477,9 @@ Every external coordinate appearing in the resolved closure of the reactor:
 | `com.jayway.jsonpath:json-path` | `3.0.0` | compile, test | `3.0.0` | `3.0.0` | `3.0.0` | current | central |
 | `com.kameleoon:kameleoon-client-java` | `4.28.1` | compile | `4.28.1` | `4.28.1` | `4.28.1` | current | central |
 | `com.kameleoon:kameleoon-openfeature-java` | `0.0.1` | compile | `0.0.1` | `0.0.1` | `0.0.1` | current | central |
-| `com.launchdarkly:launchdarkly-java-server-sdk` | `7.17.5` | compile | `7.20.0` | `7.20.0` | `7.20.0` | **behind** | central |
+| `com.launchdarkly:launchdarkly-java-server-sdk` | `7.20.0` | compile | `7.20.0` | `7.20.0` | `7.20.0` | current | central |
 | `com.launchdarkly:launchdarkly-logging` | `1.1.1` | compile, runtime | `1.1.1` | `1.1.1` | `1.1.1` | current | central |
-| `com.launchdarkly:launchdarkly-openfeature-serverprovider` | `2.0.0` | compile | `2.1.0` | `2.1.0` | `2.1.0` | **behind** | central |
+| `com.launchdarkly:launchdarkly-openfeature-serverprovider` | `2.1.0` | compile | `2.1.0` | `2.1.0` | `2.1.0` | current | central |
 | `com.launchdarkly:okhttp-eventsource` | `4.1.1`, `4.3.0` | compile, runtime | `6.0.1` | `6.0.1` | `6.0.1` | **behind** | central |
 | `com.mixpanel:mixpanel-java` | `1.13.1` | compile | `1.13.1` | `1.13.1` | `1.13.1` | current | central |
 | `com.mixpanel:mixpanel-java-openfeature` | `0.3.1` | compile | `0.3.1` | `0.3.1` | `0.3.1` | current | central |
