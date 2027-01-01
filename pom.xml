@@ -132,10 +132,10 @@
          JSONObject.keySet() for any datafile/fetched config. -->
     <json.version>20261213</json.version>
 
-    <launchdarkly-openfeature.version>2.0.0</launchdarkly-openfeature.version>
+    <launchdarkly-openfeature.version>2.1.0</launchdarkly-openfeature.version>
     <!-- Declared explicitly (not transitively): the OpenFeature provider publishes the
          LaunchDarkly SDK in runtime scope, and the starter compiles against LDConfig. -->
-    <launchdarkly-java-server-sdk.version>7.17.5</launchdarkly-java-server-sdk.version>
+    <launchdarkly-java-server-sdk.version>7.20.0</launchdarkly-java-server-sdk.version>
 
     <datadog-openfeature.version>1.70.0</datadog-openfeature.version>
 
