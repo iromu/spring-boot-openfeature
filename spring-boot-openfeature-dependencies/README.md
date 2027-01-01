@@ -39,7 +39,7 @@ dependencies {
   `go-feature-flag`, `jsonlogic-eval-provider`, `multiprovider`, `ofrep`, `statsig`, `unleash`,
   `optimizely`, `growthbook`) and its underlying vendor SDK.
 - Each third-party / vendor provider (LaunchDarkly, Datadog, Split, DevCycle, FeatBit, FeatureFlip,
-  Mixpanel, Kameleoon, Confidence, Octopus Deploy, VWO, Superposition, Ageris, CloudBees,
+  Mixpanel, Kameleoon, Confidence, Octopus Deploy, Superposition, Ageris, CloudBees,
   ConfigDirector) and its underlying client.
 
 The published POM is flattened (via the `flatten-maven-plugin`) so the resolved versions are inlined

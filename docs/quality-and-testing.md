@@ -54,11 +54,11 @@ The root pom sets `<jacoco.instruction.minimum>0.0</jacoco.instruction.minimum>`
 | gofeatureflag | 0.91 | kameleoon | 1.00 |
 | jsonlogic | 0.94 | confidence | 1.00 |
 | multiprovider | 0.87 | octopusdeploy | 1.00 |
-| ofrep | 1.0 | vwo | 1.00 |
-| statsig | 1.00 | superposition | 1.00 |
-| unleash | 0.90 | ageris | 1.00 |
-| growthbook | 0.94 | cloudbees | 1.00 |
-| gcp | 1.00 | configdirector | 1.00 |
+| ofrep | 1.0 | superposition | 1.00 |
+| statsig | 1.00 | ageris | 1.00 |
+| unleash | 0.90 | cloudbees | 1.00 |
+| growthbook | 0.94 | configdirector | 1.00 |
+| gcp | 1.00 | | |
 | optimizely | 1.0 | | |
 
 (provider module names above are abbreviated to `spring-boot-starter-openfeature-<name>`.)

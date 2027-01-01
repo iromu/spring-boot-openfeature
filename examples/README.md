@@ -4,13 +4,13 @@ Runnable sample applications that exercise the starters end-to-end. Each `<provi
 minimal Spring Boot web app that evaluates flags through the auto-configured `Client`; `unleash-advanced`
 is a richer Unleash example.
 
-There are 30 modules, one per supported provider plus the advanced Unleash app:
+There are 29 modules, one per supported provider plus the advanced Unleash app:
 `unleash-simple`, `unleash-advanced`, `configcat-simple`, `envvar-simple`, `flagd-simple`,
 `flagsmith-simple`, `flipt-simple`, `gcp-simple`, `gofeatureflag-simple`, `growthbook-simple`,
 `jsonlogic-simple`, `multiprovider-simple`, `ofrep-simple`, `optimizely-simple`, `statsig-simple`,
 `launchdarkly-simple`, `datadog-simple`, `split-simple`, `devcycle-simple`, `featbit-simple`,
 `featureflip-simple`, `mixpanel-simple`, `kameleoon-simple`, `confidence-simple`, `octopusdeploy-simple`,
-`vwo-simple`, `superposition-simple`, `ageris-simple`, `cloudbees-simple`, `configdirector-simple`.
+`superposition-simple`, `ageris-simple`, `cloudbees-simple`, `configdirector-simple`.
 
 ## Building
 
