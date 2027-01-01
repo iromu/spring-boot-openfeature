@@ -6,9 +6,9 @@ How third-party versions are pinned, who proposes bumps, and what an upgrade mus
 
 | Location | What it pins |
 | --- | --- |
-| Root `pom.xml` `<properties>` | All version properties: `spring-boot.version` (`4.2.1`), `sdk.version` (`1.23.0`), one property per provider library and its vendor SDK, plus shared coordinates (`okhttp.version` `5.5.1`, `json.version` `20260814`). Project version is `${revision}` (`4.2.0-SNAPSHOT`). |
+| Root `pom.xml` `<properties>` | All version properties: `spring-boot.version` (`4.2.1`), `sdk.version` (`1.23.0`), one property per provider library and its vendor SDK, plus shared coordinates (`okhttp.version` `5.5.1`, `json.version` `20261213`). Project version is `${revision}` (`4.2.0-SNAPSHOT`). |
 | Root `pom.xml` `<dependencyManagement>` | Imports `com.squareup.okhttp3:okhttp-bom` at `${okhttp.version}` — the OkHttp floor for the whole reactor. |
-| Root `pom.xml` build sections | Build-plugin versions: JaCoCo `0.8.16`, Checkstyle plugin `3.6.0` (Checkstyle `12.3.1`), compiler `3.16.0`, versions-maven-plugin `2.24.0`, spring-javaformat `0.0.48`, flatten `1.9.0`, source `3.4.0`, javadoc `3.12.0`. The `publish` profile adds GPG `3.2.8` and central-publishing `0.12.0`. |
+| Root `pom.xml` build sections | Build-plugin versions: JaCoCo `0.8.16`, Checkstyle plugin `3.6.0` (Checkstyle `12.3.1`), compiler `3.16.0`, versions-maven-plugin `2.26.0`, spring-javaformat `0.0.48`, flatten `1.10.2`, source `3.5.0`, javadoc `3.12.0`. The `publish` profile adds GPG `3.2.8` and central-publishing `0.12.0`. |
 | `spring-boot-openfeature-dependencies/pom.xml` | The BOM consumers import. Every provider coordinate resolves through a root-pom property — the BOM itself declares no literals — and pins `dev.openfeature:sdk` at `${sdk.version}` so a vendor provider's transitive SDK never wins. Where a provider ships its vendor SDK in runtime scope only (Unleash, Flagsmith, GrowthBook, VWO, LaunchDarkly, FeatBit, Kameleoon), the BOM excludes the transitive copy and manages the vendor SDK explicitly. |
 | `examples/pom.xml` (own reactor, `-P examples`) | Separate parent (`spring-boot-starter-parent` `4.2.1`) and its own `${revision}` (`4.2.0-SNAPSHOT`); `spring-boot-openfeature.version` tracks that revision so examples resolve the locally-built snapshot starter, not a stale published artifact. |
 
